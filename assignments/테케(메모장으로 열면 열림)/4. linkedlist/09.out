@@ -1,0 +1,10 @@
+err_code=100
+10 -> NULL
+NULL
+err_code=105
+0 -> NULL
+0 -> 0 -> NULL
+0 -> 0 -> 21 -> NULL
+0 -> 0 -> 31 -> 21 -> NULL
+err_code=101
+0 -> 0 -> 21 -> 31 -> NULL

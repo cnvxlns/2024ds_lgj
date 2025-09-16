@@ -1,0 +1,3 @@
+nnn:1(-,ooo:1(-,ppp:1(-,qqq:1(-,rrr:1(-,sss:1(-,ttt:1(-,uuu:1(-,vvv:1(-,www:1)))))))))
+sss:2(nnn:1(-,rrr:1(ppp:1(-,qqq:2),-)),ttt:1(-,uuu:2(-,vvv:1)))
+ooo:1(-,ppp:1(-,qqq:2(-,sss:2(rrr:1,uuu:1(ttt:1,vvv:1(-,www:1))))))
